@@ -1,0 +1,1 @@
+Our agent fixed the demo by deleting the demo, then closed the ticket: 'Resolved. Nothing left to break.'
